@@ -14,7 +14,7 @@ listen_address : "localhost:51800"
 issuer : <your-issuer>
 ```
 
-## Pomerium setup
+## Pomerium setup (DCR only for localhost)
 
 
 Partial pomerium config:
@@ -49,5 +49,10 @@ routes:
 
 Add to Claude:
 ```
+claude mcp add local --transport http https://pomerium-local-mcp.localhost.pomerium.io
+```
 
+Add to Codex:
+```
+claude mcp add local --url https://pomerium-local-mcp.localhost.pomerium.io
 ```
