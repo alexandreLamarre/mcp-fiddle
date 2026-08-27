@@ -1,0 +1,9 @@
+.git
+.gitignore
+bin/
+certs/
+*.yaml
+Dockerfile
+.dockerignore
+README.md
+specification/
